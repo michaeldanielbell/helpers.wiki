@@ -1,5 +1,4 @@
 `git init`
-
 Create local git repo
 
 `git add .`
