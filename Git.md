@@ -1,5 +1,3 @@
-# GIT
-
 `git init`
 Create local git repo
 
