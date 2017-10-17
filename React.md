@@ -7,15 +7,15 @@ class Greeting extends React.Component {
 }
 ```
 
-####Lifecycle
-**Mounting**
+#### Lifecycle
+**Mounting**  
 These methods are called when an instance of a component is being created and inserted into the DOM:
 `constructor()`  
 `componentWillMount()`  
 `render()`
 `componentDidMount()`
 
-**Updating**
+**Updating**  
 An update can be caused by changes to props or state. These methods are called when a component is being re-rendered:
 `componentWillReceiveProps()`  
 `shouldComponentUpdate()`  
@@ -23,10 +23,10 @@ An update can be caused by changes to props or state. These methods are called w
 `render()`  
 `componentDidUpdate()`  
 
-**Unmounting**
+**Unmounting**  
 This method is called when a component is being removed from the DOM:
 `componentWillUnmount()`  
 
-**Error Handling**
+**Error Handling**  
 This method is called when there is an error during rendering, in a lifecycle method, or in the constructor of any child component.
 `componentDidCatch()`  
