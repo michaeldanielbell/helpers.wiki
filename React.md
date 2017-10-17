@@ -19,6 +19,26 @@ const Button = ({children}, context) =>
 Button.contextTypes = {color: PropTypes.string};
 ```
 
+### OnChange Handlers
+```
+const redirectCustomer = (selected) => {
+    if (isClient) window.location.href = selected.value;
+}
+
+onChange ={selected => redirectCustomer(selected)}
+```
+
+### onClick Handlers
+```
+<li
+    onClick={() => this.openList(listName)}
+    className={
+        classNameModifier(styles.listItem, styles.listTitle)
+    }
+>
+```
+
+
 ### Lifecycle
 **Mounting**  
 These methods are called when an instance of a component is being created and inserted into the DOM:  
