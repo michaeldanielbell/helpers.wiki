@@ -7,6 +7,18 @@ class Greeting extends React.Component {
 }
 ```
 
+### Stateless Component (with context)
+```
+import PropTypes from 'prop-types';
+
+const Button = ({children}, context) =>
+  <button style={{background: context.color}}>
+    {children}
+  </button>;
+
+Button.contextTypes = {color: PropTypes.string};
+```
+
 ### Lifecycle
 **Mounting**  
 These methods are called when an instance of a component is being created and inserted into the DOM:  
